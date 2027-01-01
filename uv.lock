@@ -3778,14 +3778,14 @@ wheels = [
 
 [[package]]
 name = "python-utils"
-version = "4.1.4"
+version = "5.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c9/e7/064880019d2f205b837e5c463eb472b36e220d380e5733e49911975f7072/python_utils-4.1.4.tar.gz", hash = "sha256:a8c01f8c0b5a113fa1ab663308bb8a4773afec3cc8f9e6baeb756ac97377f8ce", size = 80130, upload-time = "2026-10-21T01:07:07.458Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/43/6a/03b5f84bdd43127e03156c3c3938915e25730df83bb77ed75f594c4df1c5/python_utils-5.0.0.tar.gz", hash = "sha256:0f1df037abb0683609242c621e9d9fcfe9dd65d96f52e4c2db473c90788a44cb", size = 600007, upload-time = "2026-12-07T00:36:12.278Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/3b/97/4dfe369f4e1eed1f50e7cbfaf5ef5e1fa025e8fa29073290d77d7aea89b1/python_utils-4.1.4-py3-none-any.whl", hash = "sha256:009251f6182f872cd4a74225cdf3636f48ee4596532082bd367797c5924d92bf", size = 49838, upload-time = "2026-10-21T01:07:05.761Z" },
+    { url = "https://files.pythonhosted.org/packages/7e/65/57b1583708f7a6ce7b4bce5cec15a7a7b06676dfc69c744c35471b8b33ea/python_utils-5.0.0-py3-none-any.whl", hash = "sha256:530f3228feca032cfd4f65e5a7fc7a7185f61bb3db01026d8b2fb061b629a15f", size = 241169, upload-time = "2026-12-07T00:36:10.804Z" },
 ]
 
 [[package]]
